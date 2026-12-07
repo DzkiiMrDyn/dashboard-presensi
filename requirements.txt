@@ -1,0 +1,5 @@
+# Untuk Streamlit Cloud (dashboard.py saja). Laptop: pip install -r requirements-laptop.txt
+streamlit>=1.46
+pandas
+altair
+requests
