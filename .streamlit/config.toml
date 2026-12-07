@@ -1,0 +1,3 @@
+# Warna grafik di dashboard.py dipilih untuk tema gelap.
+[theme]
+base = "dark"
