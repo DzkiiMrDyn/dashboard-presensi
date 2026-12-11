@@ -1,5 +1,5 @@
 {
-  "rows": 810,
+  "rows": 870,
   "test_rows": 240,
   "accuracy": 0.9875,
   "macro": {
@@ -66,12 +66,12 @@
     "minimum_threshold": 0.6899999976158142,
     "unknown_rows": 30,
     "known_score": {
-      "min": 0.3981843590736389,
-      "median": 0.744943380355835
+      "min": 0.41457271575927734,
+      "median": 0.738007128238678
     },
     "unknown_score": {
       "max": 0.6879528760910034,
-      "median": 0.6067798137664795
+      "median": 0.6104851961135864
     },
     "table": [
       {
@@ -82,31 +82,31 @@
       },
       {
         "threshold": 0.6,
-        "known_accepted": 0.975,
+        "known_accepted": 0.9708333333333333,
         "sessions_passed": 8,
         "unknown_rejected": 0.4666666666666667
       },
       {
         "threshold": 0.65,
-        "known_accepted": 0.95,
+        "known_accepted": 0.9166666666666666,
         "sessions_passed": 8,
-        "unknown_rejected": 0.8333333333333334
+        "unknown_rejected": 0.8
       },
       {
         "threshold": 0.69,
-        "known_accepted": 0.8541666666666666,
+        "known_accepted": 0.8125,
         "sessions_passed": 8,
         "unknown_rejected": 1.0
       },
       {
         "threshold": 0.7,
-        "known_accepted": 0.8041666666666667,
+        "known_accepted": 0.7583333333333333,
         "sessions_passed": 8,
         "unknown_rejected": 1.0
       },
       {
         "threshold": 0.75,
-        "known_accepted": 0.44166666666666665,
+        "known_accepted": 0.4,
         "sessions_passed": 4,
         "unknown_rejected": 1.0
       }
